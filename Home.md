@@ -9,6 +9,6 @@ CS4550/5610.
    - Assignment:
 
 
-### Alexis Brooks
+### Author: Alexis Brooks
 I am a computer science undergrad student at Northeastern. While on co-op, I did
 automated UI testing, so I have some experience with Angular.
